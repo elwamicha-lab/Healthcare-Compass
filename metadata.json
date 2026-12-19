@@ -1,0 +1,6 @@
+{
+  "name": "Healthcare AI Readiness Diagnostic",
+  "description": "Interactive assessment and improvement dashboard evaluating healthcare institutional readiness for safe, ethical, and effective AI adoption across 8 global pillars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
